@@ -1,0 +1,13 @@
+# this config supports MiniMessage
+configReloaded: "<green>✔ <white>Config has been reloaded"
+
+listener:
+  spitReceive: "Player %player% spat on you"
+
+command:
+  onlyPlayerCanUse: "<red>✘ <white>This command can only be used by a player"
+  noPermissionToUse: "<red>✘ <white>You do not have permission to use this command"
+  wrongMaterial: "<red>✘ <white>You need special item in hand to use this command"
+  noPermissionToReload: "<red>✘ <white>You do not have permission to reload the SpitSTIK plugin"
+  cooldownRemaining: "<red>✘ <white>Please wait <cooldownRemaining>s."
+

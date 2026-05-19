@@ -1,0 +1,6 @@
+name: saylayglobal
+version: '1.0'
+main: kolyamips.saylayglobal.saylayglobal
+api-version: '26.1.2'
+load: POSTWORLD
+

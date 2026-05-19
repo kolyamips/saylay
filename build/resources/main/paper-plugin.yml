@@ -1,0 +1,19 @@
+name: saylayglobal
+version: '${version}'
+main: kolyamips.saylayglobal.saylayglobal
+api-version: "26.1.2"
+author: Stamchuk & stokmenn
+website: https://t.me/StamStuido
+folia-supported: true
+dependencies:
+  server:
+    Chatty:
+      load: BEFORE
+      required: false
+      join-classpath: true
+commands:
+  saylay:
+    description: "Main command"
+  sign:
+    description: "Sign an item"
+
